@@ -449,7 +449,6 @@ int memory_allocate(void)
 		has_kanji_rom = TRUE;
 	} else {
 		has_kanji_rom = FALSE;
-		menu_lang = MENU_ENGLISH;
 	}
 
 	load_rom(rom_list[ KNJ2_ROM ], kanji_rom[1][0], 0x20000, DISP_RESULT);

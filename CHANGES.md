@@ -83,6 +83,17 @@ QUASI88, MAME and fmgen notices.
 - Normalized all volume percentage row labels to 18 display cells so the
   percentage column, value column, arrows and slider tracks align.
 
+## Menu language default fix
+
+- Removed the automatic `menu_lang = MENU_ENGLISH` assignment when
+  `N88KNJ1.ROM` is absent.
+- The Chinese localization lives in the Japanese/second-language column and
+  uses its own generated glyph table, so it does not need the Japanese kanji
+  ROM to display the translated menu.
+- With a normal default configuration the menu now remains Simplified Chinese
+  even if the user has not supplied `N88KNJ1.ROM`; an explicit `-english`
+  option can still select the original English column.
+
 ## No bundled proprietary data
 
 This repository does not add or redistribute:
