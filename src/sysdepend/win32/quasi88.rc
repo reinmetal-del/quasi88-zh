@@ -1,0 +1,191 @@
+// Win32 menu localization: UTF-8 resource source
+#pragma code_page(65001)
+
+#include "resource.h"
+
+QUASI88 MENU {
+	POPUP "系统" {
+		MENUITEM "重置",			M_SYS_RESET
+
+		POPUP "模式" {
+			MENUITEM "V2",			M_SYS_MODE_V2
+			MENUITEM "V1H",			M_SYS_MODE_V1H
+			MENUITEM "V1S",			M_SYS_MODE_V1S
+			MENUITEM "N",			M_SYS_MODE_N
+			MENUITEM SEPARATOR
+			MENUITEM "4MHz",		M_SYS_MODE_4MH
+			MENUITEM "8MHz",		M_SYS_MODE_8MH
+			MENUITEM SEPARATOR
+			MENUITEM "声卡",		M_SYS_MODE_SB
+			MENUITEM "声卡 II",	M_SYS_MODE_SB2
+		}
+
+		MENUITEM SEPARATOR
+
+		MENUITEM "V2 模式",			M_SYS_RESET_V2
+		MENUITEM "V1H 模式",			M_SYS_RESET_V1H
+		MENUITEM "V1S 模式",			M_SYS_RESET_V1S
+
+		MENUITEM SEPARATOR
+
+		MENUITEM "菜单",			M_SYS_MENU
+
+		MENUITEM SEPARATOR
+
+		MENUITEM "保存设置",			M_SYS_SAVE
+		MENUITEM "退出",			M_SYS_EXIT
+	}
+
+	POPUP "设置" {
+		POPUP "速度" {
+			MENUITEM " 25%",		M_SET_SPD_25
+			MENUITEM " 50%",		M_SET_SPD_50
+			MENUITEM "100%",		M_SET_SPD_100
+			MENUITEM "200%",		M_SET_SPD_200
+			MENUITEM "400%",		M_SET_SPD_400
+			MENUITEM SEPARATOR
+			MENUITEM "无等待",		M_SET_SPD_MAX
+		}
+
+		POPUP "子 CPU" {
+			MENUITEM "偶尔运行",	M_SET_SUB_SOME
+			MENUITEM "经常运行",		M_SET_SUB_OFT
+			MENUITEM "始终运行",		M_SET_SUB_ALL
+		}
+
+		MENUITEM "使用 FDC 等待",		M_SET_FDCWAIT
+
+		MENUITEM SEPARATOR
+
+		POPUP "刷新率" {
+			MENUITEM "60fps",		M_SET_REF_60
+			MENUITEM "30fps",		M_SET_REF_30
+			MENUITEM "20fps",		M_SET_REF_20
+			MENUITEM "15fps",		M_SET_REF_15
+		}
+
+		POPUP "隔行扫描" {
+			MENUITEM "无隔行",	M_SET_INT_NO
+			MENUITEM "跳行",		M_SET_INT_SKIP
+			MENUITEM "隔行",		M_SET_INT_YES
+		}
+
+		POPUP "屏幕大小" {
+			MENUITEM "正常大小",		M_SET_SIZ_FULL
+			MENUITEM "半尺寸",		M_SET_SIZ_HALF
+		}
+
+		MENUITEM "使用 PCG-8100",		M_SET_PCG
+
+		MENUITEM SEPARATOR
+
+		POPUP "鼠标" {
+			MENUITEM "无",		M_SET_MO_NO
+			MENUITEM "鼠标",		M_SET_MO_MOUSE
+			MENUITEM "鼠标模拟摇杆",	M_SET_MO_JOYMO
+		/*	MENUITEM "Joystick",		M_SET_MO_JOY	*/
+		}
+
+		POPUP "方向键" {
+			MENUITEM "默认",		M_SET_CUR_DEF
+			MENUITEM "映射为小键盘",		M_SET_CUR_TEN
+		}
+
+		MENUITEM "软件 NumLock",		M_SET_NUMLOCK
+		MENUITEM "假名（罗马字）",		M_SET_ROMAJI
+
+		MENUITEM SEPARATOR
+#ifdef	USE_SOUND
+#ifdef	USE_FMGEN
+		POPUP "FM 音源" {
+			MENUITEM "内置 MAME",	M_SET_FM_MAME
+			MENUITEM "fmgen",		M_SET_FM_FMGEN
+		}
+#endif
+		POPUP "采样频率" {
+			MENUITEM "48000Hz",		M_SET_FRQ_48
+			MENUITEM "44100Hz",		M_SET_FRQ_44
+			MENUITEM "22050Hz",		M_SET_FRQ_22
+			MENUITEM "11025Hz",		M_SET_FRQ_11
+		}
+
+		POPUP "声音缓冲" {
+			MENUITEM "800ms",		M_SET_BUF_800
+			MENUITEM "400ms",		M_SET_BUF_400
+			MENUITEM "200ms",		M_SET_BUF_200
+			MENUITEM "100ms",		M_SET_BUF_100
+		}
+#endif
+	}
+
+	POPUP "磁盘" {
+		POPUP "驱动器 1：" {
+			MENUITEM "<无磁盘>",		M_DRV_DRV1_NO
+
+			MENUITEM SEPARATOR
+
+			MENUITEM "更改...",		M_DRV_DRV1_CHG
+		}
+
+		POPUP "驱动器 2：" {
+			MENUITEM "<无磁盘>",		M_DRV_DRV2_NO
+
+			MENUITEM SEPARATOR
+
+			MENUITEM "更改...",		M_DRV_DRV2_CHG
+		}
+
+		MENUITEM SEPARATOR
+
+		MENUITEM "装入...",			M_DRV_CHG
+		MENUITEM "弹出",			M_DRV_UNSET
+	}
+
+	POPUP "其他" {
+		MENUITEM "屏幕截图",		M_MISC_CAPTURE
+		MENUITEM "声音录制",		M_MISC_RECORD
+		
+		POPUP "磁带镜像 [载入]" {
+			MENUITEM "设置...",		M_MISC_CLOAD_S
+			MENUITEM "清除",		M_MISC_CLOAD_U
+		}
+		POPUP "磁带镜像 [保存]" {
+			MENUITEM "设置...",		M_MISC_CSAVE_S
+			MENUITEM "清除",		M_MISC_CSAVE_U
+		}
+		
+		MENUITEM SEPARATOR
+
+		POPUP "读取状态" {
+			MENUITEM "1",			M_MISC_SLOAD_1
+			MENUITEM "2",			M_MISC_SLOAD_2
+			MENUITEM "3",			M_MISC_SLOAD_3
+			MENUITEM "4",			M_MISC_SLOAD_4
+			MENUITEM "5",			M_MISC_SLOAD_5
+			MENUITEM "6",			M_MISC_SLOAD_6
+			MENUITEM "7",			M_MISC_SLOAD_7
+			MENUITEM "8",			M_MISC_SLOAD_8
+			MENUITEM "9",			M_MISC_SLOAD_9
+		}
+		POPUP "保存状态" {
+			MENUITEM "1",			M_MISC_SSAVE_1
+			MENUITEM "2",			M_MISC_SSAVE_2
+			MENUITEM "3",			M_MISC_SSAVE_3
+			MENUITEM "4",			M_MISC_SSAVE_4
+			MENUITEM "5",			M_MISC_SSAVE_5
+			MENUITEM "6",			M_MISC_SSAVE_6
+			MENUITEM "7",			M_MISC_SSAVE_7
+			MENUITEM "8",			M_MISC_SSAVE_8
+			MENUITEM "9",			M_MISC_SSAVE_9
+		}
+
+		MENUITEM SEPARATOR
+
+		MENUITEM "显示工具栏",			M_MISC_TOOL
+		MENUITEM "显示状态栏",			M_MISC_STATUS
+	}	
+
+	POPUP "帮助" {
+		MENUITEM "关于",			M_HELP_ABOUT
+	}
+}
