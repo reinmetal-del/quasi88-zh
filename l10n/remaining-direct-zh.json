@@ -1,0 +1,7 @@
+{
+  "about.mame": "MAME 声音驱动已内置",
+  "about.fmgen": "FM 声音生成器已内置",
+  "about.monitor": "可以使用监视器模式",
+  "menu.key.none": "(无)",
+  "cpu.help.ok": " 确定 "
+}

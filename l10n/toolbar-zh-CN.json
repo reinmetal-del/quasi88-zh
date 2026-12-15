@@ -1,0 +1,18 @@
+{
+  "toolbar.reset": "重置",
+  "toolbar.openfile": "打开",
+  "toolbar.pause": "暂停",
+  "toolbar.pausego": "继续",
+  "toolbar.speedup": "加速",
+  "toolbar.restore": "恢复",
+  "toolbar.drive1": "甲盘",
+  "toolbar.drive2": "乙盘",
+  "toolbar.selectdisk": "选盘",
+  "toolbar.statefile": "存档",
+  "toolbar.keyboard": "键盘",
+  "toolbar.menu": "菜单",
+  "toolbar.quit": "退出",
+  "toolbar.fullscreen": "全屏",
+  "toolbar.window": "窗口",
+  "toolbar.back": "返回"
+}

@@ -1,0 +1,15 @@
+This localization prototype includes a generated subset of 16x16 bitmap glyphs
+from GNU Unifont 16.0.04 (unifont_all-16.0.04.hex.gz).
+
+Upstream: https://unifoundry.com/unifont/
+Required characters are selected from the Chinese UI catalog by
+tools/make_zh_font.py and copied without modifying their bitmap data into
+src/tk/zh_font.c.
+
+GNU Unifont is dual-licensed under:
+
+  * SIL Open Font License, Version 1.1 (see UNIFONT-OFL-1.1.txt), and
+  * GNU GPL, version 2 or later, with the GNU Font Embedding Exception.
+
+Copyright and authorship information is maintained by the GNU Unifont
+project at the upstream URL above.

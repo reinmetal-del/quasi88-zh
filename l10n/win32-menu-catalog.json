@@ -1,0 +1,1077 @@
+{
+  "schema": 1,
+  "resource_kind": "Win32 MENU resource (quasi88.rc)",
+  "entry_count": 107,
+  "entries": [
+    {
+      "id": "rc:popup:System#1",
+      "kind": "popup",
+      "command": "",
+      "source": "System",
+      "line": 4,
+      "span_start": 46,
+      "span_end": 52,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SYS_RESET",
+      "kind": "item",
+      "command": "M_SYS_RESET",
+      "source": "Reset",
+      "line": 5,
+      "span_start": 68,
+      "span_end": 73,
+      "target": null
+    },
+    {
+      "id": "rc:popup:Mode#1",
+      "kind": "popup",
+      "command": "",
+      "source": "Mode",
+      "line": 7,
+      "span_start": 100,
+      "span_end": 104,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SYS_MODE_V2",
+      "kind": "item",
+      "command": "M_SYS_MODE_V2",
+      "source": "V2",
+      "line": 8,
+      "span_start": 121,
+      "span_end": 123,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SYS_MODE_V1H",
+      "kind": "item",
+      "command": "M_SYS_MODE_V1H",
+      "source": "V1H",
+      "line": 9,
+      "span_start": 155,
+      "span_end": 158,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SYS_MODE_V1S",
+      "kind": "item",
+      "command": "M_SYS_MODE_V1S",
+      "source": "V1S",
+      "line": 10,
+      "span_start": 191,
+      "span_end": 194,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SYS_MODE_N",
+      "kind": "item",
+      "command": "M_SYS_MODE_N",
+      "source": "N",
+      "line": 11,
+      "span_start": 227,
+      "span_end": 228,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SYS_MODE_4MH",
+      "kind": "item",
+      "command": "M_SYS_MODE_4MH",
+      "source": "4MHz",
+      "line": 13,
+      "span_start": 281,
+      "span_end": 285,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SYS_MODE_8MH",
+      "kind": "item",
+      "command": "M_SYS_MODE_8MH",
+      "source": "8MHz",
+      "line": 14,
+      "span_start": 317,
+      "span_end": 321,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SYS_MODE_SB",
+      "kind": "item",
+      "command": "M_SYS_MODE_SB",
+      "source": "Sound Board",
+      "line": 16,
+      "span_start": 375,
+      "span_end": 386,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SYS_MODE_SB2",
+      "kind": "item",
+      "command": "M_SYS_MODE_SB2",
+      "source": "Sound Board II",
+      "line": 17,
+      "span_start": 417,
+      "span_end": 431,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SYS_RESET_V2",
+      "kind": "item",
+      "command": "M_SYS_RESET_V2",
+      "source": "V2  mode",
+      "line": 22,
+      "span_start": 488,
+      "span_end": 496,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SYS_RESET_V1H",
+      "kind": "item",
+      "command": "M_SYS_RESET_V1H",
+      "source": "V1H mode",
+      "line": 23,
+      "span_start": 528,
+      "span_end": 536,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SYS_RESET_V1S",
+      "kind": "item",
+      "command": "M_SYS_RESET_V1S",
+      "source": "V1S mode",
+      "line": 24,
+      "span_start": 569,
+      "span_end": 577,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SYS_MENU",
+      "kind": "item",
+      "command": "M_SYS_MENU",
+      "source": "Menu",
+      "line": 28,
+      "span_start": 633,
+      "span_end": 637,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SYS_SAVE",
+      "kind": "item",
+      "command": "M_SYS_SAVE",
+      "source": "Save Config",
+      "line": 32,
+      "span_start": 688,
+      "span_end": 699,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SYS_EXIT",
+      "kind": "item",
+      "command": "M_SYS_EXIT",
+      "source": "Exit",
+      "line": 33,
+      "span_start": 727,
+      "span_end": 731,
+      "target": null
+    },
+    {
+      "id": "rc:popup:Setting#1",
+      "kind": "popup",
+      "command": "",
+      "source": "Setting",
+      "line": 36,
+      "span_start": 759,
+      "span_end": 766,
+      "target": null
+    },
+    {
+      "id": "rc:popup:Speed#1",
+      "kind": "popup",
+      "command": "",
+      "source": "Speed",
+      "line": 37,
+      "span_start": 779,
+      "span_end": 784,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SET_SPD_25",
+      "kind": "item",
+      "command": "M_SET_SPD_25",
+      "source": " 25%",
+      "line": 38,
+      "span_start": 801,
+      "span_end": 805,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SET_SPD_50",
+      "kind": "item",
+      "command": "M_SET_SPD_50",
+      "source": " 50%",
+      "line": 39,
+      "span_start": 835,
+      "span_end": 839,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SET_SPD_100",
+      "kind": "item",
+      "command": "M_SET_SPD_100",
+      "source": "100%",
+      "line": 40,
+      "span_start": 869,
+      "span_end": 873,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SET_SPD_200",
+      "kind": "item",
+      "command": "M_SET_SPD_200",
+      "source": "200%",
+      "line": 41,
+      "span_start": 904,
+      "span_end": 908,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SET_SPD_400",
+      "kind": "item",
+      "command": "M_SET_SPD_400",
+      "source": "400%",
+      "line": 42,
+      "span_start": 939,
+      "span_end": 943,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SET_SPD_MAX",
+      "kind": "item",
+      "command": "M_SET_SPD_MAX",
+      "source": "No wait",
+      "line": 44,
+      "span_start": 996,
+      "span_end": 1003,
+      "target": null
+    },
+    {
+      "id": "rc:popup:Sub-CPU#1",
+      "kind": "popup",
+      "command": "",
+      "source": "Sub-CPU",
+      "line": 47,
+      "span_start": 1035,
+      "span_end": 1042,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SET_SUB_SOME",
+      "kind": "item",
+      "command": "M_SET_SUB_SOME",
+      "source": "Run sometimes",
+      "line": 48,
+      "span_start": 1059,
+      "span_end": 1072,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SET_SUB_OFT",
+      "kind": "item",
+      "command": "M_SET_SUB_OFT",
+      "source": "Run often",
+      "line": 49,
+      "span_start": 1103,
+      "span_end": 1112,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SET_SUB_ALL",
+      "kind": "item",
+      "command": "M_SET_SUB_ALL",
+      "source": "Run always",
+      "line": 50,
+      "span_start": 1143,
+      "span_end": 1153,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SET_FDCWAIT",
+      "kind": "item",
+      "command": "M_SET_FDCWAIT",
+      "source": "Use FDC-Wait",
+      "line": 53,
+      "span_start": 1188,
+      "span_end": 1200,
+      "target": null
+    },
+    {
+      "id": "rc:popup:Refresh Rate#1",
+      "kind": "popup",
+      "command": "",
+      "source": "Refresh Rate",
+      "line": 57,
+      "span_start": 1250,
+      "span_end": 1262,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SET_REF_60",
+      "kind": "item",
+      "command": "M_SET_REF_60",
+      "source": "60fps",
+      "line": 58,
+      "span_start": 1279,
+      "span_end": 1284,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SET_REF_30",
+      "kind": "item",
+      "command": "M_SET_REF_30",
+      "source": "30fps",
+      "line": 59,
+      "span_start": 1314,
+      "span_end": 1319,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SET_REF_20",
+      "kind": "item",
+      "command": "M_SET_REF_20",
+      "source": "20fps",
+      "line": 60,
+      "span_start": 1349,
+      "span_end": 1354,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SET_REF_15",
+      "kind": "item",
+      "command": "M_SET_REF_15",
+      "source": "15fps",
+      "line": 61,
+      "span_start": 1384,
+      "span_end": 1389,
+      "target": null
+    },
+    {
+      "id": "rc:popup:Interlace#1",
+      "kind": "popup",
+      "command": "",
+      "source": "Interlace",
+      "line": 64,
+      "span_start": 1420,
+      "span_end": 1429,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SET_INT_NO",
+      "kind": "item",
+      "command": "M_SET_INT_NO",
+      "source": "No Interlace",
+      "line": 65,
+      "span_start": 1446,
+      "span_end": 1458,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SET_INT_SKIP",
+      "kind": "item",
+      "command": "M_SET_INT_SKIP",
+      "source": "Skip Line",
+      "line": 66,
+      "span_start": 1487,
+      "span_end": 1496,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SET_INT_YES",
+      "kind": "item",
+      "command": "M_SET_INT_YES",
+      "source": "Interlace",
+      "line": 67,
+      "span_start": 1528,
+      "span_end": 1537,
+      "target": null
+    },
+    {
+      "id": "rc:popup:Screen Size#1",
+      "kind": "popup",
+      "command": "",
+      "source": "Screen Size",
+      "line": 70,
+      "span_start": 1569,
+      "span_end": 1580,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SET_SIZ_FULL",
+      "kind": "item",
+      "command": "M_SET_SIZ_FULL",
+      "source": "Normal size",
+      "line": 71,
+      "span_start": 1597,
+      "span_end": 1608,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SET_SIZ_HALF",
+      "kind": "item",
+      "command": "M_SET_SIZ_HALF",
+      "source": "Half size",
+      "line": 72,
+      "span_start": 1640,
+      "span_end": 1649,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SET_PCG",
+      "kind": "item",
+      "command": "M_SET_PCG",
+      "source": "Use PCG-8100",
+      "line": 75,
+      "span_start": 1685,
+      "span_end": 1697,
+      "target": null
+    },
+    {
+      "id": "rc:popup:Mouse#1",
+      "kind": "popup",
+      "command": "",
+      "source": "Mouse",
+      "line": 79,
+      "span_start": 1743,
+      "span_end": 1748,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SET_MO_NO",
+      "kind": "item",
+      "command": "M_SET_MO_NO",
+      "source": "Nothing",
+      "line": 80,
+      "span_start": 1765,
+      "span_end": 1772,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SET_MO_MOUSE",
+      "kind": "item",
+      "command": "M_SET_MO_MOUSE",
+      "source": "Mouse",
+      "line": 81,
+      "span_start": 1801,
+      "span_end": 1806,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SET_MO_JOYMO",
+      "kind": "item",
+      "command": "M_SET_MO_JOYMO",
+      "source": "Mouse as joy",
+      "line": 82,
+      "span_start": 1838,
+      "span_end": 1850,
+      "target": null
+    },
+    {
+      "id": "rc:popup:Cursor Key#1",
+      "kind": "popup",
+      "command": "",
+      "source": "Cursor Key",
+      "line": 86,
+      "span_start": 1925,
+      "span_end": 1935,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SET_CUR_DEF",
+      "kind": "item",
+      "command": "M_SET_CUR_DEF",
+      "source": "Default",
+      "line": 87,
+      "span_start": 1952,
+      "span_end": 1959,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SET_CUR_TEN",
+      "kind": "item",
+      "command": "M_SET_CUR_TEN",
+      "source": "as Ten-key",
+      "line": 88,
+      "span_start": 1990,
+      "span_end": 2000,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SET_NUMLOCK",
+      "kind": "item",
+      "command": "M_SET_NUMLOCK",
+      "source": "Software Numlock",
+      "line": 91,
+      "span_start": 2035,
+      "span_end": 2051,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SET_ROMAJI",
+      "kind": "item",
+      "command": "M_SET_ROMAJI",
+      "source": "Kana (Romaji)",
+      "line": 92,
+      "span_start": 2081,
+      "span_end": 2094,
+      "target": null
+    },
+    {
+      "id": "rc:popup:FM Generator#1",
+      "kind": "popup",
+      "command": "",
+      "source": "FM Generator",
+      "line": 97,
+      "span_start": 2176,
+      "span_end": 2188,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SET_FM_MAME",
+      "kind": "item",
+      "command": "M_SET_FM_MAME",
+      "source": "MAME embedded",
+      "line": 98,
+      "span_start": 2205,
+      "span_end": 2218,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SET_FM_FMGEN",
+      "kind": "item",
+      "command": "M_SET_FM_FMGEN",
+      "source": "fmgen",
+      "line": 99,
+      "span_start": 2248,
+      "span_end": 2253,
+      "target": null
+    },
+    {
+      "id": "rc:popup:Sample Frequency#1",
+      "kind": "popup",
+      "command": "",
+      "source": "Sample Frequency",
+      "line": 102,
+      "span_start": 2292,
+      "span_end": 2308,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SET_FRQ_48",
+      "kind": "item",
+      "command": "M_SET_FRQ_48",
+      "source": "48000Hz",
+      "line": 103,
+      "span_start": 2325,
+      "span_end": 2332,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SET_FRQ_44",
+      "kind": "item",
+      "command": "M_SET_FRQ_44",
+      "source": "44100Hz",
+      "line": 104,
+      "span_start": 2362,
+      "span_end": 2369,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SET_FRQ_22",
+      "kind": "item",
+      "command": "M_SET_FRQ_22",
+      "source": "22050Hz",
+      "line": 105,
+      "span_start": 2399,
+      "span_end": 2406,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SET_FRQ_11",
+      "kind": "item",
+      "command": "M_SET_FRQ_11",
+      "source": "11025Hz",
+      "line": 106,
+      "span_start": 2436,
+      "span_end": 2443,
+      "target": null
+    },
+    {
+      "id": "rc:popup:Sound Buffer#1",
+      "kind": "popup",
+      "command": "",
+      "source": "Sound Buffer",
+      "line": 109,
+      "span_start": 2474,
+      "span_end": 2486,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SET_BUF_800",
+      "kind": "item",
+      "command": "M_SET_BUF_800",
+      "source": "800ms",
+      "line": 110,
+      "span_start": 2503,
+      "span_end": 2508,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SET_BUF_400",
+      "kind": "item",
+      "command": "M_SET_BUF_400",
+      "source": "400ms",
+      "line": 111,
+      "span_start": 2539,
+      "span_end": 2544,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SET_BUF_200",
+      "kind": "item",
+      "command": "M_SET_BUF_200",
+      "source": "200ms",
+      "line": 112,
+      "span_start": 2575,
+      "span_end": 2580,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_SET_BUF_100",
+      "kind": "item",
+      "command": "M_SET_BUF_100",
+      "source": "100ms",
+      "line": 113,
+      "span_start": 2611,
+      "span_end": 2616,
+      "target": null
+    },
+    {
+      "id": "rc:popup:Disk#1",
+      "kind": "popup",
+      "command": "",
+      "source": "Disk",
+      "line": 118,
+      "span_start": 2657,
+      "span_end": 2661,
+      "target": null
+    },
+    {
+      "id": "rc:popup:Drive 1:#1",
+      "kind": "popup",
+      "command": "",
+      "source": "Drive 1:",
+      "line": 119,
+      "span_start": 2674,
+      "span_end": 2682,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_DRV_DRV1_NO",
+      "kind": "item",
+      "command": "M_DRV_DRV1_NO",
+      "source": "<No Disk>",
+      "line": 120,
+      "span_start": 2699,
+      "span_end": 2708,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_DRV_DRV1_CHG",
+      "kind": "item",
+      "command": "M_DRV_DRV1_CHG",
+      "source": "Change ...",
+      "line": 124,
+      "span_start": 2763,
+      "span_end": 2773,
+      "target": null
+    },
+    {
+      "id": "rc:popup:Drive 2:#1",
+      "kind": "popup",
+      "command": "",
+      "source": "Drive 2:",
+      "line": 127,
+      "span_start": 2806,
+      "span_end": 2814,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_DRV_DRV2_NO",
+      "kind": "item",
+      "command": "M_DRV_DRV2_NO",
+      "source": "<No Disk>",
+      "line": 128,
+      "span_start": 2831,
+      "span_end": 2840,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_DRV_DRV2_CHG",
+      "kind": "item",
+      "command": "M_DRV_DRV2_CHG",
+      "source": "Change ...",
+      "line": 132,
+      "span_start": 2895,
+      "span_end": 2905,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_DRV_CHG",
+      "kind": "item",
+      "command": "M_DRV_CHG",
+      "source": "Set ...",
+      "line": 137,
+      "span_start": 2963,
+      "span_end": 2970,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_DRV_UNSET",
+      "kind": "item",
+      "command": "M_DRV_UNSET",
+      "source": "Unset",
+      "line": 138,
+      "span_start": 2997,
+      "span_end": 3002,
+      "target": null
+    },
+    {
+      "id": "rc:popup:Misc#1",
+      "kind": "popup",
+      "command": "",
+      "source": "Misc",
+      "line": 141,
+      "span_start": 3031,
+      "span_end": 3035,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_MISC_CAPTURE",
+      "kind": "item",
+      "command": "M_MISC_CAPTURE",
+      "source": "Screen Capture",
+      "line": 142,
+      "span_start": 3051,
+      "span_end": 3065,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_MISC_RECORD",
+      "kind": "item",
+      "command": "M_MISC_RECORD",
+      "source": "Sound Record",
+      "line": 143,
+      "span_start": 3096,
+      "span_end": 3108,
+      "target": null
+    },
+    {
+      "id": "rc:popup:Tape-Image [Load]#1",
+      "kind": "popup",
+      "command": "",
+      "source": "Tape-Image [Load]",
+      "line": 145,
+      "span_start": 3138,
+      "span_end": 3155,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_MISC_CLOAD_S",
+      "kind": "item",
+      "command": "M_MISC_CLOAD_S",
+      "source": "Set ...",
+      "line": 146,
+      "span_start": 3172,
+      "span_end": 3179,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_MISC_CLOAD_U",
+      "kind": "item",
+      "command": "M_MISC_CLOAD_U",
+      "source": "Unset",
+      "line": 147,
+      "span_start": 3211,
+      "span_end": 3216,
+      "target": null
+    },
+    {
+      "id": "rc:popup:Tape-Image [Save]#1",
+      "kind": "popup",
+      "command": "",
+      "source": "Tape-Image [Save]",
+      "line": 149,
+      "span_start": 3248,
+      "span_end": 3265,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_MISC_CSAVE_S",
+      "kind": "item",
+      "command": "M_MISC_CSAVE_S",
+      "source": "Set ...",
+      "line": 150,
+      "span_start": 3282,
+      "span_end": 3289,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_MISC_CSAVE_U",
+      "kind": "item",
+      "command": "M_MISC_CSAVE_U",
+      "source": "Unset",
+      "line": 151,
+      "span_start": 3321,
+      "span_end": 3326,
+      "target": null
+    },
+    {
+      "id": "rc:popup:State-Load#1",
+      "kind": "popup",
+      "command": "",
+      "source": "State-Load",
+      "line": 156,
+      "span_start": 3383,
+      "span_end": 3393,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_MISC_SLOAD_1",
+      "kind": "item",
+      "command": "M_MISC_SLOAD_1",
+      "source": "1",
+      "line": 157,
+      "span_start": 3410,
+      "span_end": 3411,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_MISC_SLOAD_2",
+      "kind": "item",
+      "command": "M_MISC_SLOAD_2",
+      "source": "2",
+      "line": 158,
+      "span_start": 3444,
+      "span_end": 3445,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_MISC_SLOAD_3",
+      "kind": "item",
+      "command": "M_MISC_SLOAD_3",
+      "source": "3",
+      "line": 159,
+      "span_start": 3478,
+      "span_end": 3479,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_MISC_SLOAD_4",
+      "kind": "item",
+      "command": "M_MISC_SLOAD_4",
+      "source": "4",
+      "line": 160,
+      "span_start": 3512,
+      "span_end": 3513,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_MISC_SLOAD_5",
+      "kind": "item",
+      "command": "M_MISC_SLOAD_5",
+      "source": "5",
+      "line": 161,
+      "span_start": 3546,
+      "span_end": 3547,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_MISC_SLOAD_6",
+      "kind": "item",
+      "command": "M_MISC_SLOAD_6",
+      "source": "6",
+      "line": 162,
+      "span_start": 3580,
+      "span_end": 3581,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_MISC_SLOAD_7",
+      "kind": "item",
+      "command": "M_MISC_SLOAD_7",
+      "source": "7",
+      "line": 163,
+      "span_start": 3614,
+      "span_end": 3615,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_MISC_SLOAD_8",
+      "kind": "item",
+      "command": "M_MISC_SLOAD_8",
+      "source": "8",
+      "line": 164,
+      "span_start": 3648,
+      "span_end": 3649,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_MISC_SLOAD_9",
+      "kind": "item",
+      "command": "M_MISC_SLOAD_9",
+      "source": "9",
+      "line": 165,
+      "span_start": 3682,
+      "span_end": 3683,
+      "target": null
+    },
+    {
+      "id": "rc:popup:State-Save#1",
+      "kind": "popup",
+      "command": "",
+      "source": "State-Save",
+      "line": 167,
+      "span_start": 3716,
+      "span_end": 3726,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_MISC_SSAVE_1",
+      "kind": "item",
+      "command": "M_MISC_SSAVE_1",
+      "source": "1",
+      "line": 168,
+      "span_start": 3743,
+      "span_end": 3744,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_MISC_SSAVE_2",
+      "kind": "item",
+      "command": "M_MISC_SSAVE_2",
+      "source": "2",
+      "line": 169,
+      "span_start": 3777,
+      "span_end": 3778,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_MISC_SSAVE_3",
+      "kind": "item",
+      "command": "M_MISC_SSAVE_3",
+      "source": "3",
+      "line": 170,
+      "span_start": 3811,
+      "span_end": 3812,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_MISC_SSAVE_4",
+      "kind": "item",
+      "command": "M_MISC_SSAVE_4",
+      "source": "4",
+      "line": 171,
+      "span_start": 3845,
+      "span_end": 3846,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_MISC_SSAVE_5",
+      "kind": "item",
+      "command": "M_MISC_SSAVE_5",
+      "source": "5",
+      "line": 172,
+      "span_start": 3879,
+      "span_end": 3880,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_MISC_SSAVE_6",
+      "kind": "item",
+      "command": "M_MISC_SSAVE_6",
+      "source": "6",
+      "line": 173,
+      "span_start": 3913,
+      "span_end": 3914,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_MISC_SSAVE_7",
+      "kind": "item",
+      "command": "M_MISC_SSAVE_7",
+      "source": "7",
+      "line": 174,
+      "span_start": 3947,
+      "span_end": 3948,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_MISC_SSAVE_8",
+      "kind": "item",
+      "command": "M_MISC_SSAVE_8",
+      "source": "8",
+      "line": 175,
+      "span_start": 3981,
+      "span_end": 3982,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_MISC_SSAVE_9",
+      "kind": "item",
+      "command": "M_MISC_SSAVE_9",
+      "source": "9",
+      "line": 176,
+      "span_start": 4015,
+      "span_end": 4016,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_MISC_TOOL",
+      "kind": "item",
+      "command": "M_MISC_TOOL",
+      "source": "Show Tool",
+      "line": 181,
+      "span_start": 4075,
+      "span_end": 4084,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_MISC_STATUS",
+      "kind": "item",
+      "command": "M_MISC_STATUS",
+      "source": "Show Status",
+      "line": 182,
+      "span_start": 4113,
+      "span_end": 4124,
+      "target": null
+    },
+    {
+      "id": "rc:popup:Help#1",
+      "kind": "popup",
+      "command": "",
+      "source": "Help",
+      "line": 185,
+      "span_start": 4156,
+      "span_end": 4160,
+      "target": null
+    },
+    {
+      "id": "rc:command:M_HELP_ABOUT",
+      "kind": "item",
+      "command": "M_HELP_ABOUT",
+      "source": "About",
+      "line": 186,
+      "span_start": 4176,
+      "span_end": 4181,
+      "target": null
+    }
+  ]
+}
